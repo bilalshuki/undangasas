@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Pernikahan — Floryn Senju &amp; Robin Oops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animasi Kelopak & Bunga Jatuh -->
+  <div id="floral-layer" class="floral-layer" aria-hidden="true"></div>
+
+  <!-- Hero Cover / Sampul Undangan -->
+  <section id="hero-cover" class="hero-cover" aria-label="Sampul Undangan">
+    <div class="hero-backdrop" aria-hidden="true">
+      <span class="orb orb-1"></span>
+      <span class="orb orb-2"></span>
+      <span class="orb orb-3"></span>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-badge">Undangan Pernikahan</p>
+      <h1 class="hero-couple">Floryn Senju &amp; Robin Oops</h1>
+      <p class="hero-date-tag">Senin, 30 November 2026 &bull; Living World, Alam Sutera, Tangsel</p>
+
+      <div class="guest-box">
+        <span class="guest-label">Kepada Yth.</span>
+        <strong id="guest-name" class="guest-name">Tamu Undangan</strong>
+        <span id="guest-role" class="guest-role">Keluarga &amp; Sahabat</span>
+      </div>
+
+      <button id="open-invitation-btn" type="button" class="btn-primary">
+        Buka Undangan
+      </button>
+    </div>
+  </section>
+
+  <!-- Konten Utama Undangan -->
+  <main id="main-invitation" class="main-invitation hidden-content">
+    <header class="top-nav">
+      <div class="container nav-inner">
+        <a href="#acara" class="brand-mark">F &amp; R</a>
+        <nav class="nav-links" aria-label="Navigasi Bagian">
+          <a href="#acara">Acara</a>
+          <a href="#lokasi">Lokasi &amp; Amplop</a>
+          <a href="#galeri">Galeri</a>
+          <a href="#rsvp">RSVP</a>
+          <a href="admin.html">Panel Blast</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- 1. Informasi Acara & Hitung Mundur -->
+    <section id="acara" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Save The Date</span>
+          <h2>Informasi Acara &amp; Hitung Mundur</h2>
+          <p>
+            Dengan memohon rahmat dan ridho Tuhan Yang Maha Esa, kami mengundang Anda untuk hadir
+            pada hari bahagia pernikahan Floryn Senju dan Robin Oops di Living World, Alam Sutera, Tangsel.
+          </p>
+        </div>
+
+        <div class="countdown-card reveal" aria-live="polite">
+          <div class="countdown-grid">
+            <div class="time-box">
+              <span id="cd-days" class="time-val">00</span>
+              <span class="time-unit">Hari</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-hours" class="time-val">00</span>
+              <span class="time-unit">Jam</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-minutes" class="time-val">00</span>
+              <span class="time-unit">Menit</span>
+            </div>
+            <div class="time-box">
+              <span id="cd-seconds" class="time-val">00</span>
+              <span class="time-unit">Detik</span>
+            </div>
+          </div>
+          <div class="calendar-actions">
+            <a
+              id="gcal-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+            >
+              Simpan ke Google Kalender
+            </a>
+           
+            </button>
+          </div>
+        </div>
+
+        <div class="event-grid">
+          <article class="info-card reveal">
+            <span class="card-tag">Sesi 01</span>
+            <h3>Pemberkatan / Akad Nikah</h3>
+            <p class="event-time">Senin, 30 November 2026 &bull; 08.00 – 10.00 WIB</p>
+            <p class="event-place">Living World Alam Sutera (Grand Hall)</p>
+            <p class="event-address">Jl. Alam Sutera Boulevard Kav. 21, Alam Sutera, Tangsel</p>
+          </article>
+
+          <article class="info-card reveal">
+            <span class="card-tag">Sesi 02</span>
+            <h3>Resepsi Pernikahan</h3>
+            <p class="event-time">Senin, 30 November 2026 &bull; 11.30 – 15.00 WIB</p>
+            <p class="event-place">Living World Alam Sutera, Tangsel</p>
+            <p class="event-address">Jl. Alam Sutera Boulevard Kav. 21, Alam Sutera, Tangsel</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Navigasi Lokasi & Amplop Digital -->
+    <section id="lokasi" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Venue &amp; Wedding Gift</span>
+          <h2>Lokasi Acara &amp; Amplop Digital</h2>
+          <p>
+            Temukan rute terbaik menuju Living World Alam Sutera, Tangsel dan kirimkan tanda kasih dengan mudah.
+          </p>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="panel-card reveal">
+            <h3>Denah &amp; Navigasi Lokasi</h3>
+            <p class="panel-desc">
+              Living World — Jl. Alam Sutera Boulevard Kav. 21, Alam Sutera, Tangsel.
+            </p>
+            <div class="map-wrapper">
+              <iframe
+                title="Peta Lokasi Living World Alam Sutera, Tangsel"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=106.6440%2C-6.2480%2C106.6640%2C-6.2280&amp;layer=mapnik&amp;marker=-6.2380%2C106.6540"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="card-actions">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Living+World+Alam+Sutera+Tangsel"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                Buka di Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="panel-card reveal">
+            <h3>Amplop Digital &amp; Kirim Kado</h3>
+            <p class="panel-desc">
+              Doa restu Anda merupakan karunia terindah bagi kami. Jika berkenan berbagi tanda
+              kasih, silakan gunakan detail berikut:
+            </p>
+
+            <div class="gift-item">
+              <div>
+                <span class="gift-bank">Bank BCA</span>
+                <strong id="rek-bca" class="gift-number">7820541920</strong>
+                <span class="gift-holder">a.n. Floryn Senju</span>
+              </div>
+              <button
+                type="button"
+                class="btn-copy"
+                data-copy-target="rek-bca"
+                data-label="Nomor Rekening BCA"
+              >
+                Salin
+              </button>
+            </div>
+
+            <div class="gift-item">
+              <div>
+                <span class="gift-bank">Bank Mandiri</span>
+                <strong id="rek-mandiri" class="gift-number">1240098765432</strong>
+                <span class="gift-holder">a.n. Robin Oops</span>
+              </div>
+              <button
+                type="button"
+                class="btn-copy"
+                data-copy-target="rek-mandiri"
+                data-label="Nomor Rekening Mandiri"
+              >
+                Salin
+              </button>
+            </div>
+
+            <div class="gift-item gift-address-box">
+              <div>
+                <span class="gift-bank">Alamat Kirim Kado</span>
+                <p id="alamat-kado" class="gift-address">
+                  Living World, Jl. Alam Sutera Boulevard Kav. 21, Alam Sutera, Tangsel
+                </p>
+              </div>
+              <button
+                type="button"
+                class="btn-copy"
+                data-copy-target="alamat-kado"
+                data-label="Alamat Kirim Kado"
+              >
+                Salin
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Galeri Foto & Scroll Animation -->
+    <section id="galeri" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Our Moments</span>
+          <h2>Galeri Foto</h2>
+          <p>
+            Cuplikan perjalanan dan potret kebersamaan Floryn Senju &amp; Robin Oops menjelang hari bahagia.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal">
+            <img
+              src="images (8).jpg"
+              alt="Potret Floryn Senju"
+              loading="lazy"
+            />
+            <figcaption>Potret Floryn Senju</figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=80"
+              alt="Momen hangat pasangan saling tersenyum"
+              loading="lazy"
+            />
+            <figcaption>Janji setia dalam langkah bersama</figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <img
+              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=900&q=80"
+              alt="Detail cincin dan buket bunga pernikahan bernuansa lembut"
+              loading="lazy"
+            />
+            <figcaption>Simbol ikatan yang abadi</figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal">
+            <img
+              src="images (9).jpg"
+              alt="Robin Oops"
+              loading="lazy"
+            />
+            <figcaption>Potret Robin Opss</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Formulir Konfirmasi Kehadiran (RSVP) & Buku Tamu -->
+    <section id="rsvp" class="section section-alt">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">RSVP &amp; Guestbook</span>
+          <h2>Konfirmasi Kehadiran &amp; Buku Tamu</h2>
+          <p>
+            Mohon konfirmasi kehadiran Anda serta tuliskan ucapan dan doa terbaik untuk Floryn Senju &amp; Robin Oops.
+          </p>
+        </div>
+
+        <div class="two-col-grid rsvp-layout">
+          <form id="rsvp-form" class="panel-card reveal">
+            <h3>Form Konfirmasi Kehadiran</h3>
+
+            <div class="form-group">
+              <label for="guest-input">Nama Tamu</label>
+              <input
+                id="guest-input"
+                name="guestName"
+                type="text"
+                placeholder="Masukkan nama lengkap Anda"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="attendance-select">Status Kehadiran</label>
+              <select id="attendance-select" name="attendance" required>
+                <option value="Hadir">Hadir</option>
+                <option value="Tidak Hadir">Tidak Hadir</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message-input">Ucapan / Doa</label>
+              <textarea
+                id="message-input"
+                name="message"
+                rows="4"
+                placeholder="Tuliskan doa dan ucapan hangat untuk Floryn Senju &amp; Robin Oops..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">Kirim Konfirmasi</button>
+          </form>
+
+          <div class="panel-card reveal">
+            <div class="guestbook-header">
+              <h3>Daftar Ucapan &amp; Doa</h3>
+              <span id="guestbook-count" class="count-pill">0 Ucapan</span>
+            </div>
+            <div id="guestbook-list" class="guestbook-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Kontrol Audio (Floating Music Toggle) -->
+  <audio id="bg-music" loop preload="metadata">
+    <source
+      src="https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=romantic-piano-111577.mp3"
+      type="audio/mpeg"
+    />
+  </audio>
+
+  <button
+    id="music-toggle"
+    type="button"
+    class="music-fab"
+    aria-label="Putar atau jeda musik latar"
+    aria-pressed="false"
+    title="Putar / Jeda Musik"
+  >
+    <span id="music-icon" aria-hidden="true">&#9835;</span>
+    <span id="music-text">Musik: Off</span>
+  </button>
+
+  <!-- Notifikasi Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html> 

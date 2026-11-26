@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Blast Undangan Pernikahan — Floryn Senju &amp; Robin Oops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="admin-page">
+  <header class="top-nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-mark">F &amp; R</a>
+      <nav class="nav-links" aria-label="Navigasi Admin">
+        <a href="index.html">Halaman Undangan</a>
+        <a href="#kelola-tamu">Daftar Tamu</a>
+        <a href="#format-csv">Format CSV</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Generator Tautan &amp; WhatsApp Blast</span>
+        <h2>Manajemen Tamu Undangan Pernikahan</h2>
+        <p>
+          Pernikahan Floryn Senju &amp; Robin Oops — Alam Sutera, Tangsel. Impor file
+          <strong>data-tamu.csv</strong> atau tambah tamu secara manual untuk membuat tautan
+          personalisasi dan pesan WhatsApp otomatis.
+        </p>
+      </div>
+
+      <div id="kelola-tamu" class="admin-toolbar panel-card">
+        <div class="toolbar-row">
+          <div class="upload-group">
+            <label for="csv-file-input" class="btn-secondary">
+              Pilih File CSV (.csv)
+            </label>
+            <input id="csv-file-input" type="file" accept=".csv,text/csv" class="sr-only-input" />
+            <button id="load-sample-csv-btn" type="button" class="btn-copy">
+              Muat Contoh CSV
+            </button>
+            <button id="reset-guests-btn" type="button" class="btn-copy">
+              Reset Data
+            </button>
+          </div>
+          <span id="csv-status" class="status-note">Menampilkan data bawaan</span>
+        </div>
+
+        <form id="add-guest-form" class="add-guest-grid">
+          <div class="form-group compact-field">
+            <label for="new-guest-name">Nama Tamu</label>
+            <input id="new-guest-name" type="text" placeholder="Contoh: Hendra Wijaya" required />
+          </div>
+          <div class="form-group compact-field">
+            <label for="new-guest-role">Relasi / Kategori</label>
+            <input id="new-guest-role" type="text" placeholder="Contoh: Sahabat Kuliah" required />
+          </div>
+          <div class="form-group compact-field">
+            <label for="new-guest-wa">No. WhatsApp</label>
+            <input id="new-guest-wa" type="text" placeholder="Contoh: 081234567890" required />
+          </div>
+          <div class="compact-btn-wrap">
+            <button type="submit" class="btn-primary btn-full">Tambah Tamu</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="panel-card table-card">
+        <div class="guestbook-header">
+          <h3>Daftar Tamu &amp; Generator WhatsApp</h3>
+          <span id="guest-total-pill" class="count-pill">0 Tamu</span>
+        </div>
+
+        <div class="table-responsive">
+          <table class="guest-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Nama Tamu</th>
+                <th>Relasi / Kategori</th>
+                <th>No. WhatsApp</th>
+                <th>Tautan Undangan</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="guest-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="format-csv" class="panel-card csv-guide-card">
+        <h3>Struktur Kolom <code>data-tamu.csv</code></h3>
+        <p class="panel-desc">
+          Gunakan header kolom berikut pada file CSV Anda agar terbaca otomatis:
+        </p>
+        <pre class="code-preview">id,nama_tamu,relasi,no_whatsapp
+W-01,Budi Santoso &amp; Keluarga,Keluarga Besar,081234567801
+W-02,Siti Aminah,Sahabat SMP,081234567802
+W-03,Rizky Pratama,Rekan Kerja,081234567803</pre>
+      </div>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
