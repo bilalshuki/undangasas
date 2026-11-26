@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-  const EVENT_ISO = "2026-12-19T08:00:00+07:00";
+  const EVENT_ISO = "2026-11-30T08:00:00+07:00";
   const STORAGE_KEY = "ucapan_floryn_robin_v1";
 
   // 0. Animasi Bunga & Kelopak Biru Jatuh
